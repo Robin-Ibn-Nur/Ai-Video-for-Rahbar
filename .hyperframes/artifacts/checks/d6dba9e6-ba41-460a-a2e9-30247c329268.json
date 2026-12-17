@@ -1,0 +1,545 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Portfolio project\\Ai Video\\RAHBAR FLY OVERSEAS\\compositions\\scene1.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 10 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Portfolio project\\Ai Video\\RAHBAR FLY OVERSEAS\\compositions\\scene2.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Portfolio project\\Ai Video\\RAHBAR FLY OVERSEAS\\compositions\\scene4.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Portfolio project\\Ai Video\\RAHBAR FLY OVERSEAS\\compositions\\scene5.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.093,
+        "selector": "#s1-bg-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -11.29,
+          "top": -20.06,
+          "right": 1091.29,
+          "bottom": 1940.06,
+          "width": 1102.57,
+          "height": 1960.13
+        },
+        "containerSelector": "#s1-bg-wrap",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 11.29,
+          "right": 11.29,
+          "top": 20.06,
+          "bottom": 20.06
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "s1-bg-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/scene1.html",
+        "bbox": {
+          "x": -11.29,
+          "y": -20.06,
+          "width": 1102.57,
+          "height": 1960.13
+        },
+        "firstSeen": 2.093,
+        "lastSeen": 6.278,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.093,
+          6.278
+        ]
+      }
+    ],
+    "duration": 37.67,
+    "samples": [
+      2.093,
+      6.278,
+      10.464,
+      14.649,
+      18.835,
+      23.021,
+      27.206,
+      31.392,
+      35.577,
+      37.637
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.54:1; WCAG AA requires 3:1.",
+        "text": "IMO / WHATSAPP",
+        "fg": "rgb(16,185,129)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.54,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(15,169,118)",
+        "large": true,
+        "selector": "#s5-imo-label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene5.html",
+        "bbox": {
+          "x": 349.078125,
+          "y": 969,
+          "width": 201.84375,
+          "height": 39
+        },
+        "time": 35.577,
+        "times": [
+          35.577
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.093,
+      10.464,
+      18.835,
+      27.206,
+      35.577
+    ],
+    "checked": 31,
+    "passed": 30
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"বিদেশযাত্রা ও ভ্রমণসেবায় বিশ্বস্ত নাম\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "বিদেশযাত্রা ও ভ্রমণসেবায় বিশ্বস্ত নাম",
+        "selector": "#s1-brand-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene1.html",
+        "bbox": {
+          "x": 249,
+          "y": 363.09,
+          "width": 262.45,
+          "height": 32
+        },
+        "time": 0,
+        "times": [
+          0,
+          3.368,
+          5.364,
+          5.364
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 8.856,
+        "elements": [
+          {
+            "selector": "#s1-brand-sub",
+            "text": "বিদেশযাত্রা ও ভ্রমণসেবায় বিশ্বস্ত নাম",
+            "fontPx": 20,
+            "time": 0,
+            "seconds": 8.856
+          },
+          {
+            "selector": "#s1-pill-row > div:nth-of-type(1)",
+            "text": "ওয়ার্ক পারমিট",
+            "fontPx": 24,
+            "time": 5.364,
+            "seconds": 3.492
+          },
+          {
+            "selector": "#s1-pill-row > div:nth-of-type(2)",
+            "text": "ভ্রমণ ও ভিসা",
+            "fontPx": 24,
+            "time": 5.364,
+            "seconds": 3.492
+          },
+          {
+            "selector": "#s1-offer-sub",
+            "text": "কাজ শুরু করার আগে ০৳ অগ্রিম — কাজ বুঝে পেমেন্ট",
+            "fontPx": 25.82,
+            "time": 3.368,
+            "seconds": 5.488
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 8 text elements stay under it for 0.5 s or more, the smallest \"QAT\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "QAT",
+        "selector": "#s2-c3 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene2.html",
+        "bbox": {
+          "x": 372.8,
+          "y": 1193.68,
+          "width": 33.85,
+          "height": 27.6
+        },
+        "time": 10.602,
+        "times": [
+          9.106,
+          9.48,
+          10.104,
+          10.602,
+          11.226,
+          11.85,
+          12.474,
+          13.097
+        ],
+        "fontPx": 17.13,
+        "floorPx": 28,
+        "seconds": 6.612,
+        "elements": [
+          {
+            "selector": "#s2-c3 > span:nth-of-type(2)",
+            "text": "QAT",
+            "fontPx": 17.13,
+            "time": 10.602,
+            "seconds": 6.612
+          },
+          {
+            "selector": "#s2-c4 > span:nth-of-type(2)",
+            "text": "KWT",
+            "fontPx": 17.13,
+            "time": 11.226,
+            "seconds": 5.988
+          },
+          {
+            "selector": "#s2-card-eu > span:nth-of-type(2)",
+            "text": "WORK PERMIT",
+            "fontPx": 17.36,
+            "time": 13.097,
+            "seconds": 4.117
+          },
+          {
+            "selector": "#s2-c5 > span:nth-of-type(2)",
+            "text": "MDV",
+            "fontPx": 17.55,
+            "time": 11.85,
+            "seconds": 5.364
+          },
+          {
+            "selector": "#s2-c1 > span:nth-of-type(2)",
+            "text": "KSA",
+            "fontPx": 17.84,
+            "time": 9.48,
+            "seconds": 7.734
+          },
+          {
+            "selector": "#s2-c6 > span:nth-of-type(2)",
+            "text": "MNG",
+            "fontPx": 17.84,
+            "time": 12.474,
+            "seconds": 4.74
+          },
+          {
+            "selector": "#s2-c2 > span:nth-of-type(2)",
+            "text": "UAE",
+            "fontPx": 18,
+            "time": 10.104,
+            "seconds": 7.11
+          },
+          {
+            "selector": "#s2-kicker",
+            "text": "আমাদের চলমান সেবাসমূহ • ০১",
+            "fontPx": 22,
+            "time": 9.106,
+            "seconds": 8.108
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"আমাদের চলমান সেবাসমূহ • ০২\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "আমাদের চলমান সেবাসমূহ • ০২",
+        "selector": "#s3-a-header > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene3.html",
+        "bbox": {
+          "x": 146,
+          "y": 485.77,
+          "width": 268.95,
+          "height": 36
+        },
+        "time": 17.338,
+        "times": [
+          17.338,
+          17.712,
+          18.336,
+          18.96,
+          21.08
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 3.618,
+        "elements": [
+          {
+            "selector": "#s3-a-header > div:nth-of-type(1)",
+            "text": "আমাদের চলমান সেবাসমূহ • ০২",
+            "fontPx": 22,
+            "time": 17.338,
+            "seconds": 3.618
+          },
+          {
+            "selector": "#s3-a-c1 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "দ্রুত ও নির্ভুল ফাইল প্রসেসিং",
+            "fontPx": 22,
+            "time": 17.712,
+            "seconds": 3.244
+          },
+          {
+            "selector": "#s3-a-c2 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "সেরা রেটে সকল রুটের টিকিট",
+            "fontPx": 22,
+            "time": 18.336,
+            "seconds": 2.62
+          },
+          {
+            "selector": "#s3-a-c3 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "সম্পূর্ণ প্যাকেজ ও গাইডলাইন",
+            "fontPx": 22,
+            "time": 18.96,
+            "seconds": 1.996
+          },
+          {
+            "selector": "#s3-b-header > div:nth-of-type(1)",
+            "text": "আমাদের চলমান সেবাসমূহ • ০৩",
+            "fontPx": 22,
+            "time": 21.08,
+            "seconds": 4.117
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"আগে কোনো অগ্রিম টাকা দিতে হয় না\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "আগে কোনো অগ্রিম টাকা দিতে হয় না",
+        "selector": "#s4-top-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene4.html",
+        "bbox": {
+          "x": 285.33,
+          "y": 359.02,
+          "width": 329.33,
+          "height": 39
+        },
+        "time": 25.321,
+        "times": [
+          25.321,
+          25.82,
+          27.068
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 6.237,
+        "elements": [
+          {
+            "selector": "#s4-top-sub",
+            "text": "আগে কোনো অগ্রিম টাকা দিতে হয় না",
+            "fontPx": 24,
+            "time": 25.321,
+            "seconds": 6.237
+          },
+          {
+            "selector": "#s4-step1 > div:nth-of-type(1)",
+            "text": "১",
+            "fontPx": 26,
+            "time": 25.82,
+            "seconds": 5.738
+          },
+          {
+            "selector": "#s4-step2 > div:nth-of-type(1)",
+            "text": "২",
+            "fontPx": 26,
+            "time": 27.068,
+            "seconds": 4.49
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"Facebook • YouTube : @RAHBARFLYOVERSE...\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Facebook • YouTube : @RAHBARFLYOVERSEAS5262",
+        "selector": "#s5-social-pill",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene5.html",
+        "bbox": {
+          "x": 192.02,
+          "y": 1187.13,
+          "width": 515.96,
+          "height": 36
+        },
+        "time": 33.304,
+        "times": [
+          31.683,
+          32.556,
+          33.304
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 4.366,
+        "elements": [
+          {
+            "selector": "#s5-social-pill",
+            "text": "Facebook • YouTube : @RAHBARFLYOVERSEAS5262",
+            "fontPx": 22,
+            "time": 33.304,
+            "seconds": 4.366
+          },
+          {
+            "selector": "#s5-imo-label",
+            "text": "IMO / WHATSAPP",
+            "fontPx": 23.98,
+            "time": 32.556,
+            "seconds": 5.114
+          },
+          {
+            "selector": "#s5-tagline",
+            "text": "আপনার আস্থা, আমাদের অঙ্গীকার",
+            "fontPx": 24,
+            "time": 31.683,
+            "seconds": 5.987
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 302
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

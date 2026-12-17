@@ -1,0 +1,229 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Hind Siliguri";
+      src: url("assets/fonts/HindSiliguri-Medium.ttf") format("truetype");
+      font-weight: 500;
+    }
+    @font-face {
+      font-family: "Hind Siliguri";
+      src: url("assets/fonts/HindSiliguri-Bold.ttf") format("truetype");
+      font-weight: 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #eef6ff;
+      font-family: "Hind Siliguri", sans-serif;
+    }
+    #s2-bg-stack {
+      position: absolute;
+      inset: 0;
+    }
+    .s2-bg-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+    }
+    #s2-bg-base {
+      opacity: 1;
+      object-position: center top;
+    }
+    #s2-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        180deg,
+        rgba(238, 246, 255, 0.90) 0%,
+        rgba(238, 246, 255, 0.25) 28%,
+        rgba(255, 255, 255, 0.55) 55%,
+        rgba(10, 36, 114, 0.85) 100%
+      );
+    }
+    #s2-safe {
+      position: absolute;
+      z-index: 5;
+      top: 295px;
+      left: 140px;
+      width: 800px;
+      height: 850px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+    }
+    #s2-header {
+      background: rgba(0, 86, 210, 0.96);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 14px 20px;
+      box-shadow: 0 14px 35px rgba(0, 86, 210, 0.28);
+      border: 3px solid #ffffff;
+      text-align: center;
+    }
+    #s2-kicker {
+      font-size: 30px;
+      font-weight: 700;
+      color: #bae6fd;
+    }
+    #s2-title {
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.18;
+      color: #ffffff;
+    }
+    #s2-grid-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    #s2-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .s2-card {
+      background: rgba(255, 255, 255, 0.95);
+      border: 2.5px solid #00a8f3;
+      border-top: 6px solid #0056d2;
+      border-radius: 16px;
+      padding: 8px 12px;
+      box-shadow: 0 10px 24px rgba(10, 36, 114, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-align: center;
+    }
+    .s2-thumb {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 2px solid #0056d2;
+      flex-shrink: 0;
+    }
+    .s2-country {
+      font-size: 31px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+    #s2-card-eu {
+      grid-column: span 2;
+      background: rgba(10, 36, 114, 0.96);
+      border-color: #00a8f3;
+      border-top-color: #059669;
+    }
+    #s2-card-eu .s2-thumb {
+      border-color: #6ee7b7;
+    }
+    #s2-card-eu .s2-country {
+      color: #ffffff;
+    }
+    #s2-visa-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .s2-vpill {
+      background: #059669;
+      border: 2.5px solid #ffffff;
+      border-radius: 16px;
+      padding: 11px 12px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: 700;
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(5, 150, 105, 0.28);
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene2" data-width="1080" data-height="1920">
+    <div id="s2-bg-stack" class="clip" data-start="0" data-duration="7.48">
+      <img id="s2-bg-base" class="s2-bg-photo" src="assets/images/work_permit_visa.jpg" alt="Work Permit" />
+      <img id="s2-bg-sa" class="s2-bg-photo" src="assets/images/countries/saudi_arabia.jpg" alt="Saudi Arabia" />
+      <img id="s2-bg-ae" class="s2-bg-photo" src="assets/images/countries/dubai.jpg" alt="Dubai" />
+      <img id="s2-bg-qa" class="s2-bg-photo" src="assets/images/countries/qatar.jpg" alt="Qatar" />
+      <img id="s2-bg-kw" class="s2-bg-photo" src="assets/images/countries/kuwait.jpg" alt="Kuwait" />
+      <img id="s2-bg-mv" class="s2-bg-photo" src="assets/images/countries/maldives.jpg" alt="Maldives" />
+      <img id="s2-bg-mn" class="s2-bg-photo" src="assets/images/countries/mongolia.jpg" alt="Mongolia" />
+      <img id="s2-bg-eu" class="s2-bg-photo" src="assets/images/countries/europe.jpg" alt="Europe" />
+      <div id="s2-scrim"></div>
+    </div>
+
+    <div id="s2-safe">
+      <div id="s2-header" class="clip" data-start="0" data-duration="7.48">
+        <div id="s2-kicker">আমাদের চলমান সেবাসমূহ • ০১</div>
+        <div id="s2-title">বিদেশে চাকরি ও ওয়ার্ক পারমিট</div>
+      </div>
+
+      <div id="s2-grid-wrap">
+        <div id="s2-grid">
+          <div id="s2-c1" class="s2-card clip" data-start="0.35" data-duration="7.13">
+            <img class="s2-thumb" src="assets/images/countries/saudi_arabia.jpg" alt="Saudi Arabia" />
+            <span class="s2-country">সৌদি আরব</span>
+          </div>
+          <div id="s2-c2" class="s2-card clip" data-start="0.85" data-duration="6.63">
+            <img class="s2-thumb" src="assets/images/countries/dubai.jpg" alt="Dubai" />
+            <span class="s2-country">দুবাই</span>
+          </div>
+          <div id="s2-c3" class="s2-card clip" data-start="1.35" data-duration="6.13">
+            <img class="s2-thumb" src="assets/images/countries/qatar.jpg" alt="Qatar" />
+            <span class="s2-country">কাতার</span>
+          </div>
+          <div id="s2-c4" class="s2-card clip" data-start="1.85" data-duration="5.63">
+            <img class="s2-thumb" src="assets/images/countries/kuwait.jpg" alt="Kuwait" />
+            <span class="s2-country">কুয়েত</span>
+          </div>
+          <div id="s2-c5" class="s2-card clip" data-start="2.35" data-duration="5.13">
+            <img class="s2-thumb" src="assets/images/countries/maldives.jpg" alt="Maldives" />
+            <span class="s2-country">মালদ্বীপ</span>
+          </div>
+          <div id="s2-c6" class="s2-card clip" data-start="2.85" data-duration="4.63">
+            <img class="s2-thumb" src="assets/images/countries/mongolia.jpg" alt="Mongolia" />
+            <span class="s2-country">মঙ্গোলিয়া</span>
+          </div>
+          <div id="s2-card-eu" class="s2-card clip" data-start="3.35" data-duration="4.13">
+            <img class="s2-thumb" src="assets/images/countries/europe.jpg" alt="Europe" />
+            <span class="s2-country">ইউরোপের নির্বাচিত দেশসমূহ</span>
+          </div>
+        </div>
+
+        <div id="s2-visa-row">
+          <div id="s2-v1" class="s2-vpill clip" data-start="4.25" data-duration="3.23">আমেল মঞ্জিল ভিসা</div>
+          <div id="s2-v2" class="s2-vpill clip" data-start="4.85" data-duration="2.63">ফ্যামিলি ভিসা</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s2-safe", { clipPath: "inset(0 100% 0 0)", opacity: 0.4 }, { clipPath: "inset(0 0% 0 0)", opacity: 1, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#s2-bg-base", { scale: 1.0 }, { scale: 1.08, duration: 1.0, ease: "none" }, 0);
+
+    const countries = [
+      { card: "#s2-c1", bg: "#s2-bg-sa", t: 0.35 },
+      { card: "#s2-c2", bg: "#s2-bg-ae", t: 0.85 },
+      { card: "#s2-c3", bg: "#s2-bg-qa", t: 1.35 },
+      { card: "#s2-c4", bg: "#s2-bg-kw", t: 1.85 },
+      { card: "#s2-c5", bg: "#s2-bg-mv", t: 2.35 },
+      { card: "#s2-c6", bg: "#s2-bg-mn", t: 2.85 },
+      { card: "#s2-card-eu", bg: "#s2-bg-eu", t: 3.35 },
+    ];
+    for (const c of countries) {
+      tl.fromTo(c.bg, { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1.0, duration: 0.35, ease: "power2.out" }, c.t);
+      tl.fromTo(c.card, { y: 24, opacity: 0, scale: 0.82 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.7)" }, c.t);
+    }
+
+    tl.fromTo("#s2-v1", { y: 24, opacity: 0, scale: 0.88 }, { y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 4.25);
+    tl.fromTo("#s2-v2", { y: 24, opacity: 0, scale: 0.88 }, { y: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 4.85);
+    tl.to("#s2-safe", { opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in" }, 7.22);
+    window.__timelines["scene2"] = tl;
+  </script>
+</template>

@@ -1,0 +1,257 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Hind Siliguri";
+      src: url("assets/fonts/HindSiliguri-Medium.ttf") format("truetype");
+      font-weight: 500;
+    }
+    @font-face {
+      font-family: "Hind Siliguri";
+      src: url("assets/fonts/HindSiliguri-Bold.ttf") format("truetype");
+      font-weight: 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #eef6ff;
+      font-family: "Hind Siliguri", sans-serif;
+    }
+    #s3-beatA {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, #ffffff 0%, #eef6ff 60%, #dbeafe 100%);
+    }
+    #s3-beatA-safe {
+      position: absolute;
+      top: 295px;
+      left: 140px;
+      width: 800px;
+      height: 850px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+      text-align: center;
+    }
+    #s3-a-header {
+      background: #0056d2;
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 18px 22px;
+      box-shadow: 0 14px 32px rgba(0, 86, 210, 0.22);
+      text-align: center;
+    }
+    .s3-kicker {
+      font-size: 30px;
+      font-weight: 700;
+      color: #bae6fd;
+    }
+    .s3-title {
+      font-size: 38px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.18;
+      margin-top: 2px;
+    }
+    .s3-card {
+      background: #ffffff;
+      border: 2.5px solid #00a8f3;
+      border-radius: 20px;
+      padding: 14px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 12px 30px rgba(0, 86, 210, 0.14);
+      text-align: center;
+    }
+    .s3-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .s3-icon-box {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: #eef6ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .s3-card-text {
+      font-size: 33px;
+      font-weight: 700;
+      color: #1a1a1a;
+      line-height: 1.2;
+    }
+    .s3-card-sub {
+      font-size: 30px;
+      font-weight: 500;
+      color: #4a4a4a;
+    }
+
+    #s3-beatB {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    #s3-doc-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    #s3-doc-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(238, 246, 255, 0.94) 0%,
+        rgba(255, 255, 255, 0.22) 34%,
+        rgba(255, 255, 255, 0.35) 54%,
+        rgba(238, 246, 255, 0.96) 100%
+      );
+    }
+    #s3-beatB-safe {
+      position: absolute;
+      top: 295px;
+      left: 140px;
+      width: 800px;
+      height: 850px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+    }
+    #s3-b-header {
+      background: #0a2472;
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 16px 22px;
+      border: 3px solid #ffffff;
+      box-shadow: 0 14px 32px rgba(10, 36, 114, 0.24);
+      text-align: center;
+    }
+    #s3-doc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .s3-doc-pill {
+      background: #ffffff;
+      border: 2.5px solid #0056d2;
+      border-radius: 18px;
+      padding: 15px 14px;
+      font-size: 30px;
+      font-weight: 700;
+      color: #1a1a1a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-align: center;
+      box-shadow: 0 10px 24px rgba(0, 86, 210, 0.14);
+    }
+    .s3-dot {
+      color: #059669;
+      font-weight: 700;
+    }
+    #s3-doc-badge {
+      grid-column: span 2;
+      background: #059669;
+      color: #ffffff;
+      border-color: #ffffff;
+    }
+    #s3-doc-badge .s3-dot {
+      color: #ffffff;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene3" data-width="1080" data-height="1920">
+    <div id="s3-beatA" class="clip" data-start="0" data-duration="3.50">
+      <div id="s3-beatA-safe">
+        <div id="s3-a-header">
+          <div class="s3-kicker">আমাদের চলমান সেবাসমূহ • ০২</div>
+          <div class="s3-title">ভ্রমণ ও টিকিটিং সেবা</div>
+        </div>
+        <div id="s3-a-c1" class="s3-card">
+          <div class="s3-card-top">
+            <div id="s3-i1" class="s3-icon-box">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#0056D2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="11" r="3"/><path d="M8 17h8"/>
+              </svg>
+            </div>
+            <div class="s3-card-text">বিভিন্ন দেশের ভিজিট ভিসা</div>
+          </div>
+          <div class="s3-card-sub">দ্রুত ও নির্ভুল ফাইল প্রসেসিং</div>
+        </div>
+        <div id="s3-a-c2" class="s3-card">
+          <div class="s3-card-top">
+            <div id="s3-i2" class="s3-icon-box">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#00A8F3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>
+              </svg>
+            </div>
+            <div class="s3-card-text">আন্তর্জাতিক বিমান টিকিট</div>
+          </div>
+          <div class="s3-card-sub">সেরা রেটে সকল রুটের টিকিট</div>
+        </div>
+        <div id="s3-a-c3" class="s3-card">
+          <div class="s3-card-top">
+            <div id="s3-i3" class="s3-icon-box">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+              </svg>
+            </div>
+            <div class="s3-card-text">হজ্জ ও উমরাহ ভিসা</div>
+          </div>
+          <div class="s3-card-sub">সম্পূর্ণ প্যাকেজ ও গাইডলাইন</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="s3-beatB" class="clip" data-start="3.18" data-duration="3.93">
+      <img id="s3-doc-img" src="assets/images/document_services.jpg" alt="Document Services" />
+      <div id="s3-doc-scrim"></div>
+      <div id="s3-beatB-safe">
+        <div id="s3-b-header">
+          <div class="s3-kicker">আমাদের চলমান সেবাসমূহ • ০৩</div>
+          <div class="s3-title">ডকুমেন্ট ও মেডিকেল সেবা</div>
+        </div>
+        <div id="s3-doc-grid">
+          <div id="s3-d1" class="s3-doc-pill"><span class="s3-dot" data-layout-ignore>✓</span> মেডিকেল প্রসেসিং</div>
+          <div id="s3-d2" class="s3-doc-pill"><span class="s3-dot" data-layout-ignore>✓</span> পাসপোর্ট সেবা</div>
+          <div id="s3-d3" class="s3-doc-pill"><span class="s3-dot" data-layout-ignore>✓</span> জন্ম নিবন্ধন</div>
+          <div id="s3-d4" class="s3-doc-pill"><span class="s3-dot" data-layout-ignore>✓</span> NID সংক্রান্ত সেবা</div>
+          <div id="s3-doc-badge" class="s3-doc-pill"><span class="s3-dot" data-layout-ignore>✓</span> সকল ডকুমেন্টের দ্রুত সমাধান</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s3-beatA-safe", { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.4)" }, 0);
+    tl.fromTo("#s3-a-c1", { y: 30, opacity: 0, scale: 0.92 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.5)" }, 0.25);
+    tl.fromTo("#s3-i1", { rotation: -12, scale: 0.8 }, { rotation: 0, scale: 1.05, duration: 0.32, ease: "back.out(1.6)" }, 0.30);
+    tl.fromTo("#s3-a-c2", { y: 30, opacity: 0, scale: 0.92 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.5)" }, 0.80);
+    tl.fromTo("#s3-i2", { rotation: 15, scale: 0.8 }, { rotation: 0, scale: 1.05, duration: 0.32, ease: "back.out(1.6)" }, 0.85);
+    tl.fromTo("#s3-a-c3", { y: 30, opacity: 0, scale: 0.92 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.5)" }, 1.35);
+    tl.fromTo("#s3-i3", { rotation: -15, scale: 0.8 }, { rotation: 0, scale: 1.05, duration: 0.32, ease: "back.out(1.6)" }, 1.40);
+    tl.to("#s3-beatA", { opacity: 0, scale: 1.06, duration: 0.28, ease: "power2.inOut" }, 3.15);
+
+    tl.fromTo("#s3-beatB", { clipPath: "circle(10% at 50% 50%)", opacity: 0 }, { clipPath: "circle(100% at 50% 50%)", opacity: 1, duration: 0.42, ease: "power3.out" }, 3.18);
+    tl.fromTo("#s3-doc-img", { scale: 1.0 }, { scale: 1.10, duration: 3.93, ease: "none" }, 3.18);
+    tl.fromTo("#s3-b-header", { y: -22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 3.25);
+    tl.fromTo("#s3-d1", { y: 22, opacity: 0, scale: 0.88 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.6)" }, 3.65);
+    tl.fromTo("#s3-d2", { y: 22, opacity: 0, scale: 0.88 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.6)" }, 4.05);
+    tl.fromTo("#s3-d3", { y: 22, opacity: 0, scale: 0.88 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.6)" }, 4.45);
+    tl.fromTo("#s3-d4", { y: 22, opacity: 0, scale: 0.88 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.6)" }, 4.85);
+    tl.fromTo("#s3-doc-badge", { y: 22, opacity: 0, scale: 0.88 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.6)" }, 5.30);
+    tl.to("#s3-beatB", { opacity: 0, duration: 0.25, ease: "power2.in" }, 6.84);
+    window.__timelines["scene3"] = tl;
+  </script>
+</template>
